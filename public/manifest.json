@@ -1,0 +1,16 @@
+{
+  "name": "AIFit Coach",
+  "short_name": "AIFit",
+  "description": "AI-powered personal fitness trainer with workout generation, form feedback, and nutrition guidance",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#3b82f6",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
